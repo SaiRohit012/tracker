@@ -38,14 +38,14 @@
       "source_id": "8165441",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:03.348975+00:00",
+      "fetched_at": "2026-12-22T08:52:52.705046+00:00",
       "legacy_ids": [
         "gh_coinbase_8165441"
       ],
       "experience_hint": "3+ years of experience",
       "seniority": "unspecified",
       "first_seen": "2026-09-20T00:09:38.150803+00:00",
-      "last_seen": "2026-12-22T01:24:03.409415+00:00",
+      "last_seen": "2026-12-22T08:52:52.859556+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -421,18 +421,18 @@
       "source_id": "7956918",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:04.842416+00:00",
+      "fetched_at": "2026-12-22T08:52:53.499801+00:00",
       "legacy_ids": [
         "gh_rubrik_7956918"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-09-20T00:09:44.131711+00:00",
-      "last_seen": "2026-12-22T01:24:04.884480+00:00",
+      "last_seen": "2026-12-22T08:52:53.548638+00:00",
       "active": true,
       "delivered_at": null,
       "link_status": "unverified",
-      "link_checked_at": "2026-12-22T01:25:16.035931+00:00"
+      "link_checked_at": "2026-12-22T08:54:38.036759+00:00"
     },
     "d8fdd8db0c47ebb67f218cd80d0abc09": {
       "id": "d8fdd8db0c47ebb67f218cd80d0abc09",
@@ -992,14 +992,14 @@
       "source_id": "489fe662-5d28-4305-953e-91ee21e8538c",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:07.645900+00:00",
+      "fetched_at": "2026-12-22T08:52:56.544734+00:00",
       "legacy_ids": [
         "lv_meesho_489fe662-5d28-4305-953e-91ee21e8538c"
       ],
       "experience_hint": "4-7 years of experience",
       "seniority": "unspecified",
       "first_seen": "2026-09-20T00:09:52.746603+00:00",
-      "last_seen": "2026-12-22T01:24:07.672712+00:00",
+      "last_seen": "2026-12-22T08:52:56.584172+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -1537,18 +1537,18 @@
       "source_id": "4808098002",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:10.437270+00:00",
+      "fetched_at": "2026-12-22T08:52:57.781990+00:00",
       "legacy_ids": [
         "gh_sigmoid_4808098002"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-09-20T00:09:54.089225+00:00",
-      "last_seen": "2026-12-22T01:24:10.968530+00:00",
+      "last_seen": "2026-12-22T08:52:58.314022+00:00",
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:16.149785+00:00"
+      "link_checked_at": "2026-12-22T08:54:38.145737+00:00"
     },
     "3cbbc91c8fd50cc1568b441aea5d22bb": {
       "id": "3cbbc91c8fd50cc1568b441aea5d22bb",
@@ -1583,18 +1583,18 @@
       "source_id": "8456543002",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:12.796989+00:00",
+      "fetched_at": "2026-12-22T08:52:59.202366+00:00",
       "legacy_ids": [
         "gh_gravitonresearchcapital_8456543002"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-09-20T00:09:57.130161+00:00",
-      "last_seen": "2026-12-22T01:24:12.814852+00:00",
+      "last_seen": "2026-12-22T08:52:59.218239+00:00",
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:16.165347+00:00"
+      "link_checked_at": "2026-12-22T08:54:38.295739+00:00"
     },
     "1a6fff0ff2f0afef214508f15795e1fe": {
       "id": "1a6fff0ff2f0afef214508f15795e1fe",
@@ -1608,18 +1608,18 @@
       "source_id": "4004918002",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:12.799786+00:00",
+      "fetched_at": "2026-12-22T08:52:59.214767+00:00",
       "legacy_ids": [
         "gh_gravitonresearchcapital_4004918002"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-09-20T00:09:57.130177+00:00",
-      "last_seen": "2026-12-22T01:24:12.814861+00:00",
+      "last_seen": "2026-12-22T08:52:59.218247+00:00",
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:16.286880+00:00"
+      "link_checked_at": "2026-12-22T08:54:38.388579+00:00"
     },
     "755bf80071dca2e57ba8bd7a9d681bb0": {
       "id": "755bf80071dca2e57ba8bd7a9d681bb0",
@@ -1658,14 +1658,14 @@
       "source_id": "5099344002",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:12.807622+00:00",
+      "fetched_at": "2026-12-22T08:52:59.216842+00:00",
       "legacy_ids": [
         "gh_gravitonresearchcapital_5099344002"
       ],
       "experience_hint": "3 to 4 years of relevant experience",
       "seniority": "unspecified",
       "first_seen": "2026-09-20T00:09:57.130195+00:00",
-      "last_seen": "2026-12-22T01:24:12.814868+00:00",
+      "last_seen": "2026-12-22T08:52:59.218252+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -1706,18 +1706,18 @@
       "source_id": "4004920002",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:12.808119+00:00",
+      "fetched_at": "2026-12-22T08:52:59.217180+00:00",
       "legacy_ids": [
         "gh_gravitonresearchcapital_4004920002"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-09-20T00:09:57.130213+00:00",
-      "last_seen": "2026-12-22T01:24:12.814874+00:00",
+      "last_seen": "2026-12-22T08:52:59.218258+00:00",
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:16.310876+00:00"
+      "link_checked_at": "2026-12-22T08:54:38.454436+00:00"
     },
     "1d575b3789a51895a5f69727f7e7d155": {
       "id": "1d575b3789a51895a5f69727f7e7d155",
@@ -1731,18 +1731,18 @@
       "source_id": "8147013002",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:12.808692+00:00",
+      "fetched_at": "2026-12-22T08:52:59.217609+00:00",
       "legacy_ids": [
         "gh_gravitonresearchcapital_8147013002"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-09-20T00:09:57.130221+00:00",
-      "last_seen": "2026-12-22T01:24:12.814879+00:00",
+      "last_seen": "2026-12-22T08:52:59.218263+00:00",
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:16.423602+00:00"
+      "link_checked_at": "2026-12-22T08:54:38.477305+00:00"
     },
     "93a9b9bc5032ace4fe5583552b2fd67f": {
       "id": "93a9b9bc5032ace4fe5583552b2fd67f",
@@ -1848,14 +1848,14 @@
       "source_id": "4006731005",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:13.056662+00:00",
+      "fetched_at": "2026-12-22T08:52:59.196581+00:00",
       "legacy_ids": [
         "gh_gleanwork_4006731005"
       ],
       "experience_hint": "6+ years of experience",
       "seniority": "unspecified",
       "first_seen": "2026-09-20T00:09:57.545693+00:00",
-      "last_seen": "2026-12-22T01:24:13.120570+00:00",
+      "last_seen": "2026-12-22T08:52:59.278879+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -1894,14 +1894,14 @@
       "source_id": "4012745005",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:13.071528+00:00",
+      "fetched_at": "2026-12-22T08:52:59.212123+00:00",
       "legacy_ids": [
         "gh_gleanwork_4012745005"
       ],
       "experience_hint": "6+ years of experience",
       "seniority": "unspecified",
       "first_seen": "2026-09-20T00:09:57.545711+00:00",
-      "last_seen": "2026-12-22T01:24:13.120577+00:00",
+      "last_seen": "2026-12-22T08:52:59.278885+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -1930,18 +1930,18 @@
         }
       },
       "published_at": "2026-12-03T04:00:05.649+00:00",
-      "fetched_at": "2026-12-22T01:24:13.259196+00:00",
+      "fetched_at": "2026-12-22T08:52:59.454100+00:00",
       "legacy_ids": [
         "ab_openai_bf036b23-cd23-46d0-a02f-4b1483f4698a"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-09-20T00:09:58.211594+00:00",
-      "last_seen": "2026-12-22T01:24:13.700448+00:00",
+      "last_seen": "2026-12-22T08:53:00.132214+00:00",
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:13.145002+00:00"
+      "link_checked_at": "2026-12-22T08:54:35.232929+00:00"
     },
     "9bb45c5a744a914057fee19dd430a8a7": {
       "id": "9bb45c5a744a914057fee19dd430a8a7",
@@ -2389,7 +2389,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:13.143867+00:00"
+      "link_checked_at": "2026-12-22T08:54:35.224929+00:00"
     },
     "ecf60a73fcc477ab6e32231f6d604031": {
       "id": "ecf60a73fcc477ab6e32231f6d604031",
@@ -2433,7 +2433,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:15.184661+00:00"
+      "link_checked_at": "2026-12-22T08:54:37.283068+00:00"
     },
     "31acf6c3173a3d18477876929059b962": {
       "id": "31acf6c3173a3d18477876929059b962",
@@ -2456,7 +2456,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:15.248362+00:00"
+      "link_checked_at": "2026-12-22T08:54:37.766147+00:00"
     },
     "492b91f25309c81a395db79b9d90dea6": {
       "id": "492b91f25309c81a395db79b9d90dea6",
@@ -2479,7 +2479,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:15.857039+00:00"
+      "link_checked_at": "2026-12-22T08:54:37.853176+00:00"
     },
     "38edc0ed5a6590ca48ca540288c57fd8": {
       "id": "38edc0ed5a6590ca48ca540288c57fd8",
@@ -2571,7 +2571,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:15.159210+00:00"
+      "link_checked_at": "2026-12-22T08:54:37.126427+00:00"
     },
     "4c9cead035dc7580803120fac6bb072c": {
       "id": "4c9cead035dc7580803120fac6bb072c",
@@ -3332,7 +3332,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:12.020895+00:00"
+      "link_checked_at": "2026-12-22T08:54:34.613355+00:00"
     },
     "bc36e596fc27994e8621101a93de0334": {
       "id": "bc36e596fc27994e8621101a93de0334",
@@ -3633,18 +3633,18 @@
       "source_id": "8829029002",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:09.543680+00:00",
+      "fetched_at": "2026-12-22T08:52:54.312592+00:00",
       "legacy_ids": [
         "gh_databricks_8829029002"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-09-30T06:43:36.024177+00:00",
-      "last_seen": "2026-12-22T01:24:11.154452+00:00",
+      "last_seen": "2026-12-22T08:52:54.662738+00:00",
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:16.448535+00:00"
+      "link_checked_at": "2026-12-22T08:54:38.538369+00:00"
     },
     "62c269a6999b10345f758e081fc9736d": {
       "id": "62c269a6999b10345f758e081fc9736d",
@@ -3837,7 +3837,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:13.928524+00:00"
+      "link_checked_at": "2026-12-22T08:54:36.342477+00:00"
     },
     "963120586c640260435bc71d95f3d761": {
       "id": "963120586c640260435bc71d95f3d761",
@@ -3860,7 +3860,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:14.766442+00:00"
+      "link_checked_at": "2026-12-22T08:54:36.601833+00:00"
     },
     "8900591843dfca52a34fea76a0498a7d": {
       "id": "8900591843dfca52a34fea76a0498a7d",
@@ -4920,18 +4920,18 @@
       "source_id": "8258587",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:06.490206+00:00",
+      "fetched_at": "2026-12-22T08:52:54.775328+00:00",
       "legacy_ids": [
         "gh_twilio_8258587"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-10-08T15:37:07.850980+00:00",
-      "last_seen": "2026-12-22T01:24:06.658720+00:00",
+      "last_seen": "2026-12-22T08:52:55.076500+00:00",
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:16.567488+00:00"
+      "link_checked_at": "2026-12-22T08:54:38.603010+00:00"
     },
     "425b7010082d77452587a99ecde4e643": {
       "id": "425b7010082d77452587a99ecde4e643",
@@ -5322,14 +5322,14 @@
       "source_id": "9c642a77-5b07-40a2-a7f0-0c396b2b97c5",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:07.646739+00:00",
+      "fetched_at": "2026-12-22T08:52:56.545351+00:00",
       "legacy_ids": [
         "lv_meesho_9c642a77-5b07-40a2-a7f0-0c396b2b97c5"
       ],
       "experience_hint": "5–8 years of experience",
       "seniority": "unspecified",
       "first_seen": "2026-10-13T11:47:55.762333+00:00",
-      "last_seen": "2026-12-22T01:24:07.672724+00:00",
+      "last_seen": "2026-12-22T08:52:56.584180+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -5387,14 +5387,14 @@
       "source_id": "4739203005",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:12.865774+00:00",
+      "fetched_at": "2026-12-22T08:52:59.060489+00:00",
       "legacy_ids": [
         "gh_gleanwork_4739203005"
       ],
       "experience_hint": "3–5 years of experience",
       "seniority": "unspecified",
       "first_seen": "2026-10-13T11:48:01.983481+00:00",
-      "last_seen": "2026-12-22T01:24:13.120553+00:00",
+      "last_seen": "2026-12-22T08:52:59.278865+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -5419,7 +5419,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:14.948500+00:00"
+      "link_checked_at": "2026-12-22T08:54:37.077816+00:00"
     },
     "ab3c00064e064010a1606c1a766d5920": {
       "id": "ab3c00064e064010a1606c1a766d5920",
@@ -5954,18 +5954,18 @@
       "source_id": "8012782003",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:09.911472+00:00",
+      "fetched_at": "2026-12-22T08:52:57.615602+00:00",
       "legacy_ids": [
         "gh_contentstack_8012782003"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-10-20T15:06:11.749532+00:00",
-      "last_seen": "2026-12-22T01:24:10.628583+00:00",
+      "last_seen": "2026-12-22T08:52:58.177124+00:00",
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:16.608156+00:00"
+      "link_checked_at": "2026-12-22T08:54:38.659068+00:00"
     },
     "319490919895c20f4866a34f47894399": {
       "id": "319490919895c20f4866a34f47894399",
@@ -6685,7 +6685,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:14.836459+00:00"
+      "link_checked_at": "2026-12-22T08:54:36.790428+00:00"
     },
     "cebfcb511dda75144957f5c14c09615c": {
       "id": "cebfcb511dda75144957f5c14c09615c",
@@ -6699,18 +6699,18 @@
       "source_id": "8032547003",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:09.956295+00:00",
+      "fetched_at": "2026-12-22T08:52:57.644102+00:00",
       "legacy_ids": [
         "gh_contentstack_8032547003"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-10-29T14:18:42.466659+00:00",
-      "last_seen": "2026-12-22T01:24:10.628594+00:00",
+      "last_seen": "2026-12-22T08:52:58.177132+00:00",
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:16.774466+00:00"
+      "link_checked_at": "2026-12-22T08:54:38.734059+00:00"
     },
     "22637dcb31a85d2ef12b24e9f3cda486": {
       "id": "22637dcb31a85d2ef12b24e9f3cda486",
@@ -6724,12 +6724,12 @@
       "source_id": "/job/India---Hyderabad/Software-Engineering-MTS--Salesforce-Developer_JR366273",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:13.803631+00:00",
+      "fetched_at": "2026-12-22T08:53:00.940094+00:00",
       "legacy_ids": [],
       "experience_hint": "3–5 years of software development experience",
       "seniority": "unspecified",
       "first_seen": "2026-10-29T14:18:48.018632+00:00",
-      "last_seen": "2026-12-22T01:24:13.805938+00:00",
+      "last_seen": "2026-12-22T08:53:00.941675+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -7039,14 +7039,14 @@
       "source_id": "5457986008",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:08.977533+00:00",
+      "fetched_at": "2026-12-22T08:52:56.872280+00:00",
       "legacy_ids": [
         "gh_observeai_5457986008"
       ],
       "experience_hint": "6 - 10 years of experience",
       "seniority": "unspecified",
       "first_seen": "2026-11-02T20:47:25.030909+00:00",
-      "last_seen": "2026-12-22T01:24:08.978146+00:00",
+      "last_seen": "2026-12-22T08:52:56.895009+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -7187,18 +7187,18 @@
       "source_id": "4746981005",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:13.035726+00:00",
+      "fetched_at": "2026-12-22T08:52:59.181068+00:00",
       "legacy_ids": [
         "gh_gleanwork_4746981005"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-11-04T15:26:24.615765+00:00",
-      "last_seen": "2026-12-22T01:24:13.120563+00:00",
+      "last_seen": "2026-12-22T08:52:59.278873+00:00",
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:16.860796+00:00"
+      "link_checked_at": "2026-12-22T08:54:38.882405+00:00"
     },
     "d5de0760ae389d73281613b63fd6a967": {
       "id": "d5de0760ae389d73281613b63fd6a967",
@@ -7256,14 +7256,14 @@
       "source_id": "8028473",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:06.647520+00:00",
+      "fetched_at": "2026-12-22T08:52:55.071836+00:00",
       "legacy_ids": [
         "gh_twilio_8028473"
       ],
       "experience_hint": "3+ years of experience",
       "seniority": "unspecified",
       "first_seen": "2026-11-05T18:55:59.307213+00:00",
-      "last_seen": "2026-12-22T01:24:06.658732+00:00",
+      "last_seen": "2026-12-22T08:52:55.076524+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -7589,14 +7589,14 @@
       "source_id": "8377184",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:04.850557+00:00",
+      "fetched_at": "2026-12-22T08:52:53.510700+00:00",
       "legacy_ids": [
         "gh_rubrik_8377184"
       ],
       "experience_hint": "5-8 years of experience",
       "seniority": "unspecified",
       "first_seen": "2026-11-12T18:55:33.311707+00:00",
-      "last_seen": "2026-12-22T01:24:04.884486+00:00",
+      "last_seen": "2026-12-22T08:52:53.548644+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -7708,18 +7708,18 @@
       "source_id": "8349847",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:04.836804+00:00",
+      "fetched_at": "2026-12-22T08:52:53.495483+00:00",
       "legacy_ids": [
         "gh_rubrik_8349847"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-11-17T03:52:59.004445+00:00",
-      "last_seen": "2026-12-22T01:24:04.884464+00:00",
+      "last_seen": "2026-12-22T08:52:53.548624+00:00",
       "active": true,
       "delivered_at": null,
       "link_status": "unverified",
-      "link_checked_at": "2026-12-22T01:25:17.069278+00:00"
+      "link_checked_at": "2026-12-22T08:54:38.883080+00:00"
     },
     "4386dfeadc2b078b13c0b659ff85dcc4": {
       "id": "4386dfeadc2b078b13c0b659ff85dcc4",
@@ -7777,18 +7777,18 @@
       "source_id": "8122751",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:06.110182+00:00",
+      "fetched_at": "2026-12-22T08:52:54.990267+00:00",
       "legacy_ids": [
         "gh_mongodb_8122751"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-11-18T13:58:27.818929+00:00",
-      "last_seen": "2026-12-22T01:24:06.417317+00:00",
+      "last_seen": "2026-12-22T08:52:55.309484+00:00",
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:17.139861+00:00"
+      "link_checked_at": "2026-12-22T08:54:38.961639+00:00"
     },
     "f87273b95e0843f0e06369ef37ed744f": {
       "id": "f87273b95e0843f0e06369ef37ed744f",
@@ -7802,18 +7802,18 @@
       "source_id": "8951153002",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:10.271228+00:00",
+      "fetched_at": "2026-12-22T08:52:57.730133+00:00",
       "legacy_ids": [
         "gh_sigmoid_8951153002"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-11-19T13:04:32.060667+00:00",
-      "last_seen": "2026-12-22T01:24:10.968512+00:00",
+      "last_seen": "2026-12-22T08:52:58.314004+00:00",
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:17.344504+00:00"
+      "link_checked_at": "2026-12-22T08:54:39.172641+00:00"
     },
     "04dbf58164e395d5f1e30531ae076da8": {
       "id": "04dbf58164e395d5f1e30531ae076da8",
@@ -7850,14 +7850,14 @@
       "source_id": "8956084002",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:10.408040+00:00",
+      "fetched_at": "2026-12-22T08:52:57.770611+00:00",
       "legacy_ids": [
         "gh_sigmoid_8956084002"
       ],
       "experience_hint": "3–6 years of experience",
       "seniority": "unspecified",
       "first_seen": "2026-11-20T11:42:53.754341+00:00",
-      "last_seen": "2026-12-22T01:24:10.968523+00:00",
+      "last_seen": "2026-12-22T08:52:58.314014+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -7963,14 +7963,14 @@
       "source_id": "8940982002",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:05.398145+00:00",
+      "fetched_at": "2026-12-22T08:52:53.652254+00:00",
       "legacy_ids": [
         "gh_gitlab_8940982002"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-11-24T06:01:44.392083+00:00",
-      "last_seen": "2026-12-22T01:24:05.784183+00:00",
+      "last_seen": "2026-12-22T08:52:53.919319+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -8049,18 +8049,18 @@
         }
       },
       "published_at": "2026-11-26T08:06:11.586+00:00",
-      "fetched_at": "2026-12-22T01:24:08.741859+00:00",
+      "fetched_at": "2026-12-22T08:52:56.714804+00:00",
       "legacy_ids": [
         "ab_atlan_dbb8cec5-f9b8-46af-bbbe-9638c5646638"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-11-26T15:14:56.741699+00:00",
-      "last_seen": "2026-12-22T01:24:08.755250+00:00",
+      "last_seen": "2026-12-22T08:52:56.736549+00:00",
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:13.518689+00:00"
+      "link_checked_at": "2026-12-22T08:54:36.085972+00:00"
     },
     "4c89dcf712a212c12ca6a38ae1cf8b0a": {
       "id": "4c89dcf712a212c12ca6a38ae1cf8b0a",
@@ -8112,7 +8112,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:13.607276+00:00"
+      "link_checked_at": "2026-12-22T08:54:36.172786+00:00"
     },
     "db8ac6c992b2b6d6eb6523e2512cbaf3": {
       "id": "db8ac6c992b2b6d6eb6523e2512cbaf3",
@@ -8476,14 +8476,14 @@
       "source_id": "8414242",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:06.650979+00:00",
+      "fetched_at": "2026-12-22T08:52:55.073137+00:00",
       "legacy_ids": [
         "gh_twilio_8414242"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-12-02T10:51:06.310446+00:00",
-      "last_seen": "2026-12-22T01:24:06.658750+00:00",
+      "last_seen": "2026-12-22T08:52:55.076541+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -8499,14 +8499,14 @@
       "source_id": "c6d3b167-4763-4710-921c-3c6c197742f8",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:04.360288+00:00",
+      "fetched_at": "2026-12-22T08:52:53.312665+00:00",
       "legacy_ids": [
         "lv_paytm_c6d3b167-4763-4710-921c-3c6c197742f8"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-12-03T13:23:32.206124+00:00",
-      "last_seen": "2026-12-22T01:24:04.421840+00:00",
+      "last_seen": "2026-12-22T08:52:53.419366+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -8575,7 +8575,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:13.491895+00:00"
+      "link_checked_at": "2026-12-22T08:54:35.576717+00:00"
     },
     "a43587751faeb79916edb63d8bab0e85": {
       "id": "a43587751faeb79916edb63d8bab0e85",
@@ -8589,14 +8589,14 @@
       "source_id": "8405589",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:04.840625+00:00",
+      "fetched_at": "2026-12-22T08:52:53.498405+00:00",
       "legacy_ids": [
         "gh_rubrik_8405589"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-12-04T08:36:33.683464+00:00",
-      "last_seen": "2026-12-22T01:24:04.884473+00:00",
+      "last_seen": "2026-12-22T08:52:53.548632+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -8711,7 +8711,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:15.896795+00:00"
+      "link_checked_at": "2026-12-22T08:54:37.959202+00:00"
     },
     "7f97cb9d15dd0c65491767eae0e4f569": {
       "id": "7f97cb9d15dd0c65491767eae0e4f569",
@@ -8820,7 +8820,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:14.158754+00:00"
+      "link_checked_at": "2026-12-22T08:54:36.375131+00:00"
     },
     "5bc386ea7f0a7386773adf53ad49f164": {
       "id": "5bc386ea7f0a7386773adf53ad49f164",
@@ -8843,7 +8843,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:14.214736+00:00"
+      "link_checked_at": "2026-12-22T08:54:36.439250+00:00"
     },
     "52b66ec2800f3060e101504f4b561e22": {
       "id": "52b66ec2800f3060e101504f4b561e22",
@@ -8866,7 +8866,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:15.015986+00:00"
+      "link_checked_at": "2026-12-22T08:54:37.103613+00:00"
     },
     "89b8ebb66921b2b0cdd4911ff842e42e": {
       "id": "89b8ebb66921b2b0cdd4911ff842e42e",
@@ -8889,7 +8889,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:12.755725+00:00"
+      "link_checked_at": "2026-12-22T08:54:35.123926+00:00"
     },
     "fb74c8d32260acddf5d70e39708b55c2": {
       "id": "fb74c8d32260acddf5d70e39708b55c2",
@@ -8912,7 +8912,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:14.321720+00:00"
+      "link_checked_at": "2026-12-22T08:54:36.515430+00:00"
     },
     "6737ebb0519d08109fa8b3ba12f36314": {
       "id": "6737ebb0519d08109fa8b3ba12f36314",
@@ -8935,7 +8935,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:13.663068+00:00"
+      "link_checked_at": "2026-12-22T08:54:36.318161+00:00"
     },
     "f54cf8feda979f28a68505ea18cd7a2b": {
       "id": "f54cf8feda979f28a68505ea18cd7a2b",
@@ -8995,14 +8995,14 @@
       "source_id": "8878948002",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:08.848261+00:00",
+      "fetched_at": "2026-12-22T08:52:54.016383+00:00",
       "legacy_ids": [
         "gh_databricks_8878948002"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-12-11T20:52:06.692939+00:00",
-      "last_seen": "2026-12-22T01:24:11.154435+00:00",
+      "last_seen": "2026-12-22T08:52:54.662726+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -9018,14 +9018,14 @@
       "source_id": "8878949002",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:09.025759+00:00",
+      "fetched_at": "2026-12-22T08:52:54.119441+00:00",
       "legacy_ids": [
         "gh_databricks_8878949002"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-12-11T20:52:06.693007+00:00",
-      "last_seen": "2026-12-22T01:24:11.154445+00:00",
+      "last_seen": "2026-12-22T08:52:54.662733+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -9050,7 +9050,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:12.604305+00:00"
+      "link_checked_at": "2026-12-22T08:54:35.084290+00:00"
     },
     "8e6b330b0fc5819afc0f1f6c61cdf442": {
       "id": "8e6b330b0fc5819afc0f1f6c61cdf442",
@@ -9064,14 +9064,14 @@
       "source_id": "8473209",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:06.649263+00:00",
+      "fetched_at": "2026-12-22T08:52:55.068749+00:00",
       "legacy_ids": [
         "gh_twilio_8473209"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-12-15T05:05:40.891527+00:00",
-      "last_seen": "2026-12-22T01:24:06.658741+00:00",
+      "last_seen": "2026-12-22T08:52:55.076511+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -9087,14 +9087,14 @@
       "source_id": "8486142",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:06.653991+00:00",
+      "fetched_at": "2026-12-22T08:52:55.070838+00:00",
       "legacy_ids": [
         "gh_twilio_8486142"
       ],
       "experience_hint": "Not extracted; review posting",
       "seniority": "unspecified",
       "first_seen": "2026-12-16T12:23:45.981238+00:00",
-      "last_seen": "2026-12-22T01:24:06.658758+00:00",
+      "last_seen": "2026-12-22T08:52:55.076517+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -9110,14 +9110,14 @@
       "source_id": "4536272005",
       "compensation": {},
       "published_at": null,
-      "fetched_at": "2026-12-22T01:24:13.079670+00:00",
+      "fetched_at": "2026-12-22T08:52:59.222477+00:00",
       "legacy_ids": [
         "gh_gleanwork_4536272005"
       ],
       "experience_hint": "1+ years of experience",
       "seniority": "unspecified",
       "first_seen": "2026-12-16T12:23:51.456489+00:00",
-      "last_seen": "2026-12-22T01:24:13.120583+00:00",
+      "last_seen": "2026-12-22T08:52:59.278891+00:00",
       "active": true,
       "delivered_at": null
     },
@@ -9148,7 +9148,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:12.022680+00:00"
+      "link_checked_at": "2026-12-22T08:54:34.615262+00:00"
     },
     "2d555bb2195ea53c0dea583b4e577e87": {
       "id": "2d555bb2195ea53c0dea583b4e577e87",
@@ -9177,7 +9177,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:12.498283+00:00"
+      "link_checked_at": "2026-12-22T08:54:35.083265+00:00"
     },
     "36c1a58b17deb2ae5eb3405852fcda0c": {
       "id": "36c1a58b17deb2ae5eb3405852fcda0c",
@@ -9256,7 +9256,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:12.021536+00:00"
+      "link_checked_at": "2026-12-22T08:54:34.614082+00:00"
     },
     "ef8eb0856cbd2fe328449d11af7e90c8": {
       "id": "ef8eb0856cbd2fe328449d11af7e90c8",
@@ -9285,7 +9285,7 @@
       "active": true,
       "delivered_at": null,
       "link_status": "reachable",
-      "link_checked_at": "2026-12-22T01:25:12.022218+00:00"
+      "link_checked_at": "2026-12-22T08:54:34.614618+00:00"
     },
     "b6b7a1a2e0ca1431a8549a3f8c12b96c": {
       "id": "b6b7a1a2e0ca1431a8549a3f8c12b96c",
@@ -9422,10 +9422,10 @@
       "pages": 0,
       "detail": "No verified URL",
       "source_url": "",
-      "checked_at": "2026-12-22T01:24:00.323433+00:00",
+      "checked_at": "2026-12-22T08:52:49.494581+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9436,10 +9436,10 @@
       "pages": 0,
       "detail": "No verified URL",
       "source_url": "",
-      "checked_at": "2026-12-22T01:24:00.354459+00:00",
+      "checked_at": "2026-12-22T08:52:49.531246+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9450,10 +9450,10 @@
       "pages": 0,
       "detail": "No verified URL",
       "source_url": "",
-      "checked_at": "2026-12-22T01:24:00.383014+00:00",
+      "checked_at": "2026-12-22T08:52:49.710385+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9464,10 +9464,10 @@
       "pages": 0,
       "detail": "No verified URL",
       "source_url": "",
-      "checked_at": "2026-12-22T01:24:00.408025+00:00",
+      "checked_at": "2026-12-22T08:52:49.829747+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9478,10 +9478,10 @@
       "pages": 0,
       "detail": "No verified URL",
       "source_url": "",
-      "checked_at": "2026-12-22T01:24:00.432951+00:00",
+      "checked_at": "2026-12-22T08:52:49.949056+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9492,10 +9492,10 @@
       "pages": 0,
       "detail": "No verified URL",
       "source_url": "",
-      "checked_at": "2026-12-22T01:24:00.457887+00:00",
+      "checked_at": "2026-12-22T08:52:50.071247+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9506,10 +9506,10 @@
       "pages": 0,
       "detail": "No verified URL",
       "source_url": "",
-      "checked_at": "2026-12-22T01:24:00.482831+00:00",
+      "checked_at": "2026-12-22T08:52:50.307464+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9520,10 +9520,10 @@
       "pages": 0,
       "detail": "No verified URL",
       "source_url": "",
-      "checked_at": "2026-12-22T01:24:00.507723+00:00",
+      "checked_at": "2026-12-22T08:52:50.326568+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9534,10 +9534,10 @@
       "pages": 0,
       "detail": "No verified URL",
       "source_url": "",
-      "checked_at": "2026-12-22T01:24:00.536369+00:00",
+      "checked_at": "2026-12-22T08:52:50.386538+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9548,10 +9548,10 @@
       "pages": 0,
       "detail": "No verified URL",
       "source_url": "",
-      "checked_at": "2026-12-22T01:24:00.563738+00:00",
+      "checked_at": "2026-12-22T08:52:50.403353+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9562,10 +9562,10 @@
       "pages": 0,
       "detail": "No verified URL",
       "source_url": "",
-      "checked_at": "2026-12-22T01:24:00.589205+00:00",
+      "checked_at": "2026-12-22T08:52:50.421194+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9576,10 +9576,10 @@
       "pages": 0,
       "detail": "No verified URL",
       "source_url": "",
-      "checked_at": "2026-12-22T01:24:00.617232+00:00",
+      "checked_at": "2026-12-22T08:52:50.442474+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9590,10 +9590,10 @@
       "pages": 0,
       "detail": "No verified URL",
       "source_url": "",
-      "checked_at": "2026-12-22T01:24:00.644207+00:00",
+      "checked_at": "2026-12-22T08:52:50.459140+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9604,24 +9604,24 @@
       "pages": 0,
       "detail": "HTTP 429",
       "source_url": "https://akamai.wd1.myworkdayjobs.com/wday/cxs/akamai/External/jobs",
-      "checked_at": "2026-12-22T01:24:00.673469+00:00",
+      "checked_at": "2026-12-22T08:52:50.479626+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
     "Qualcomm India": {
       "company": "Qualcomm India",
-      "status": "blocked",
+      "status": "failed",
       "total": 0,
       "pages": 0,
-      "detail": "HTTP 429",
+      "detail": "HTTP 422",
       "source_url": "https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs",
-      "checked_at": "2026-12-22T01:24:00.670150+00:00",
+      "checked_at": "2026-12-22T08:52:50.476658+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9632,10 +9632,10 @@
       "pages": 0,
       "detail": "HTTP 422",
       "source_url": "https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs",
-      "checked_at": "2026-12-22T01:24:00.670492+00:00",
+      "checked_at": "2026-12-22T08:52:50.477782+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9646,10 +9646,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/wayfair/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:00.831281+00:00",
+      "checked_at": "2026-12-22T08:52:50.644656+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9660,25 +9660,25 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/arcesium/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:00.863471+00:00",
+      "checked_at": "2026-12-22T08:52:50.700674+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
     "Airbnb India": {
       "company": "Airbnb India",
       "status": "ok",
-      "total": 196,
+      "total": 195,
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/airbnb/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:00.747745+00:00",
+      "checked_at": "2026-12-22T08:52:50.556525+00:00",
       "scope": "whole board",
       "matched": 0,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:00.747745+00:00",
+      "last_success": "2026-12-22T08:52:50.556525+00:00",
       "alerted": false
     },
     "BlackRock India": {
@@ -9688,10 +9688,10 @@
       "pages": 0,
       "detail": "HTTP 429",
       "source_url": "https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Experienced_Professionals/jobs",
-      "checked_at": "2026-12-22T01:24:00.953547+00:00",
+      "checked_at": "2026-12-22T08:52:50.744894+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9702,10 +9702,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/zeta/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:01.197527+00:00",
+      "checked_at": "2026-12-22T08:52:50.960678+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9716,25 +9716,25 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/ICG/jobs",
-      "checked_at": "2026-12-22T01:24:01.387297+00:00",
+      "checked_at": "2026-12-22T08:52:51.089561+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
     "Coupang India": {
       "company": "Coupang India",
       "status": "ok",
-      "total": 661,
+      "total": 652,
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/coupang/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:00.777939+00:00",
+      "checked_at": "2026-12-22T08:52:50.618959+00:00",
       "scope": "whole board",
       "matched": 0,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:00.777939+00:00",
+      "last_success": "2026-12-22T08:52:50.618959+00:00",
       "alerted": false
     },
     "Coinbase India": {
@@ -9744,39 +9744,39 @@
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:01.416283+00:00",
+      "checked_at": "2026-12-22T08:52:51.132070+00:00",
       "scope": "whole board",
       "matched": 1,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:01.416283+00:00",
+      "last_success": "2026-12-22T08:52:51.132070+00:00",
       "alerted": false
     },
     "Visa India": {
       "company": "Visa India",
-      "status": "partial",
-      "total": 40,
-      "pages": 2,
-      "detail": "Some Workday job details unavailable",
+      "status": "blocked",
+      "total": 0,
+      "pages": 0,
+      "detail": "HTTP 429",
       "source_url": "https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs",
-      "checked_at": "2026-12-22T01:24:00.980345+00:00",
-      "scope": "India country facet",
-      "matched": 2,
-      "consecutive_errors": 95,
+      "checked_at": "2026-12-22T08:52:50.813330+00:00",
+      "scope": "whole board",
+      "matched": 0,
+      "consecutive_errors": 96,
       "last_success": "2026-11-16T02:06:17.332148+00:00",
       "alerted": false
     },
     "Razorpay": {
       "company": "Razorpay",
       "status": "ok",
-      "total": 24,
+      "total": 25,
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/razorpaysoftwareprivatelimited/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:02.670324+00:00",
+      "checked_at": "2026-12-22T08:52:51.653787+00:00",
       "scope": "whole board",
       "matched": 0,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:02.670324+00:00",
+      "last_success": "2026-12-22T08:52:51.653787+00:00",
       "alerted": false
     },
     "Intuit India": {
@@ -9786,10 +9786,10 @@
       "pages": 0,
       "detail": "HTTP 429",
       "source_url": "https://intuit.wd1.myworkdayjobs.com/wday/cxs/intuit/Intuit_Careers/jobs",
-      "checked_at": "2026-12-22T01:24:02.951191+00:00",
+      "checked_at": "2026-12-22T08:52:51.836224+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9800,10 +9800,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/rippling/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:03.022278+00:00",
+      "checked_at": "2026-12-22T08:52:51.966689+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9814,25 +9814,25 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://api.lever.co/v0/postings/phonepe?mode=json",
-      "checked_at": "2026-12-22T01:24:03.069562+00:00",
+      "checked_at": "2026-12-22T08:52:51.984124+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
     "Groww": {
       "company": "Groww",
       "status": "ok",
-      "total": 10,
+      "total": 8,
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/groww/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:03.146570+00:00",
+      "checked_at": "2026-12-22T08:52:52.128696+00:00",
       "scope": "whole board",
       "matched": 0,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:03.146570+00:00",
+      "last_success": "2026-12-22T08:52:52.128696+00:00",
       "alerted": false
     },
     "CoinSwitch": {
@@ -9842,10 +9842,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://api.lever.co/v0/postings/coinswitch?mode=json",
-      "checked_at": "2026-12-22T01:24:03.409094+00:00",
+      "checked_at": "2026-12-22T08:52:52.140948+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9856,10 +9856,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://api.lever.co/v0/postings/yubi?mode=json",
-      "checked_at": "2026-12-22T01:24:03.412318+00:00",
+      "checked_at": "2026-12-22T08:52:52.175338+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9870,24 +9870,24 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://api.lever.co/v0/postings/sliceit?mode=json",
-      "checked_at": "2026-12-22T01:24:03.424724+00:00",
+      "checked_at": "2026-12-22T08:52:52.292475+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
     "Adobe India": {
       "company": "Adobe India",
-      "status": "partial",
-      "total": 40,
-      "pages": 2,
-      "detail": "Some Workday job details unavailable",
+      "status": "blocked",
+      "total": 0,
+      "pages": 0,
+      "detail": "HTTP 429",
       "source_url": "https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
-      "checked_at": "2026-12-22T01:24:00.669459+00:00",
-      "scope": "India country facet",
-      "matched": 1,
-      "consecutive_errors": 8,
+      "checked_at": "2026-12-22T08:52:50.476103+00:00",
+      "scope": "whole board",
+      "matched": 0,
+      "consecutive_errors": 9,
       "last_success": "2026-12-20T00:56:49.373297+00:00",
       "alerted": false
     },
@@ -9898,10 +9898,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/smallcase/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:03.608125+00:00",
+      "checked_at": "2026-12-22T08:52:52.363387+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9912,10 +9912,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/jeeveshq/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:03.627370+00:00",
+      "checked_at": "2026-12-22T08:52:52.364493+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9926,10 +9926,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/khatabook/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:03.706039+00:00",
+      "checked_at": "2026-12-22T08:52:52.391795+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9940,10 +9940,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/progcap/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:03.732814+00:00",
+      "checked_at": "2026-12-22T08:52:52.414848+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9954,10 +9954,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/simpl/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:03.816295+00:00",
+      "checked_at": "2026-12-22T08:52:52.472181+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9968,10 +9968,10 @@
       "pages": 0,
       "detail": "HTTP 429",
       "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/External/jobs",
-      "checked_at": "2026-12-22T01:24:03.843771+00:00",
+      "checked_at": "2026-12-22T08:52:52.477047+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -9982,25 +9982,25 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://api.lever.co/v0/postings/blackhawknetwork?mode=json",
-      "checked_at": "2026-12-22T01:24:03.945190+00:00",
+      "checked_at": "2026-12-22T08:52:52.533811+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
     "Rubrik India": {
       "company": "Rubrik India",
       "status": "ok",
-      "total": 239,
+      "total": 238,
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/rubrik/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:03.972726+00:00",
+      "checked_at": "2026-12-22T08:52:52.555198+00:00",
       "scope": "whole board",
       "matched": 4,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:03.972726+00:00",
+      "last_success": "2026-12-22T08:52:52.555198+00:00",
       "alerted": false
     },
     "Netskope India": {
@@ -10010,11 +10010,11 @@
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/netskope/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:04.111466+00:00",
+      "checked_at": "2026-12-22T08:52:52.603887+00:00",
       "scope": "whole board",
       "matched": 0,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:04.111466+00:00",
+      "last_success": "2026-12-22T08:52:52.603887+00:00",
       "alerted": false
     },
     "Confluent India": {
@@ -10024,10 +10024,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/confluent/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:04.421612+00:00",
+      "checked_at": "2026-12-22T08:52:52.706392+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10038,25 +10038,25 @@
       "pages": 2,
       "detail": "",
       "source_url": "https://api.lever.co/v0/postings/paytm?mode=json",
-      "checked_at": "2026-12-22T01:24:03.845269+00:00",
+      "checked_at": "2026-12-22T08:52:52.497610+00:00",
       "scope": "whole board",
       "matched": 1,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:03.845269+00:00",
+      "last_success": "2026-12-22T08:52:52.497610+00:00",
       "alerted": false
     },
     "Databricks India": {
       "company": "Databricks India",
       "status": "ok",
-      "total": 729,
+      "total": 730,
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:04.537703+00:00",
+      "checked_at": "2026-12-22T08:52:52.772291+00:00",
       "scope": "whole board",
       "matched": 3,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:04.537703+00:00",
+      "last_success": "2026-12-22T08:52:52.772291+00:00",
       "alerted": false
     },
     "Snowflake India": {
@@ -10066,10 +10066,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/snowflake/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:04.884249+00:00",
+      "checked_at": "2026-12-22T08:52:52.773399+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10080,10 +10080,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/uptycs/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:04.892938+00:00",
+      "checked_at": "2026-12-22T08:52:52.882156+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10094,10 +10094,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/fortanix/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:05.037099+00:00",
+      "checked_at": "2026-12-22T08:52:53.045551+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10108,10 +10108,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/safesecurity/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:05.049169+00:00",
+      "checked_at": "2026-12-22T08:52:53.063502+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10122,11 +10122,11 @@
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:04.889562+00:00",
+      "checked_at": "2026-12-22T08:52:52.844567+00:00",
       "scope": "whole board",
       "matched": 1,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:04.889562+00:00",
+      "last_success": "2026-12-22T08:52:52.844567+00:00",
       "alerted": false
     },
     "Teradata India": {
@@ -10136,10 +10136,10 @@
       "pages": 0,
       "detail": "HTTP 429",
       "source_url": "https://teradata.wd1.myworkdayjobs.com/wday/cxs/teradata/Teradata_Careers/jobs",
-      "checked_at": "2026-12-22T01:24:05.173741+00:00",
+      "checked_at": "2026-12-22T08:52:53.230364+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10150,10 +10150,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/docusign/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:05.231492+00:00",
+      "checked_at": "2026-12-22T08:52:53.413389+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10164,10 +10164,10 @@
       "pages": 0,
       "detail": "HTTP 429",
       "source_url": "https://experian.wd3.myworkdayjobs.com/wday/cxs/experian/Experian_Careers/jobs",
-      "checked_at": "2026-12-22T01:24:05.195384+00:00",
+      "checked_at": "2026-12-22T08:52:53.237397+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10178,11 +10178,11 @@
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:05.370119+00:00",
+      "checked_at": "2026-12-22T08:52:53.491855+00:00",
       "scope": "whole board",
       "matched": 0,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:05.370119+00:00",
+      "last_success": "2026-12-22T08:52:53.491855+00:00",
       "alerted": false
     },
     "PayPal India": {
@@ -10192,24 +10192,24 @@
       "pages": 0,
       "detail": "HTTP 429",
       "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs",
-      "checked_at": "2026-12-22T01:24:02.371640+00:00",
+      "checked_at": "2026-12-22T08:52:51.438912+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 95,
+      "consecutive_errors": 96,
       "last_success": "2026-11-16T02:06:18.709097+00:00",
       "alerted": false
     },
     "Nvidia India": {
       "company": "Nvidia India",
-      "status": "partial",
-      "total": 20,
-      "pages": 1,
-      "detail": "Some Workday job details unavailable",
+      "status": "blocked",
+      "total": 0,
+      "pages": 0,
+      "detail": "HTTP 429",
       "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-      "checked_at": "2026-12-22T01:24:00.669885+00:00",
-      "scope": "India country facet",
-      "matched": 1,
-      "consecutive_errors": 95,
+      "checked_at": "2026-12-22T08:52:50.476455+00:00",
+      "scope": "whole board",
+      "matched": 0,
+      "consecutive_errors": 96,
       "last_success": "2026-11-16T02:06:16.472309+00:00",
       "alerted": false
     },
@@ -10220,11 +10220,11 @@
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/mongodb/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:05.403646+00:00",
+      "checked_at": "2026-12-22T08:52:53.548074+00:00",
       "scope": "whole board",
       "matched": 1,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:05.403646+00:00",
+      "last_success": "2026-12-22T08:52:53.548074+00:00",
       "alerted": false
     },
     "Swiggy": {
@@ -10234,10 +10234,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://api.lever.co/v0/postings/swiggy?mode=json",
-      "checked_at": "2026-12-22T01:24:06.657898+00:00",
+      "checked_at": "2026-12-22T08:52:54.662507+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10248,11 +10248,11 @@
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:05.783936+00:00",
+      "checked_at": "2026-12-22T08:52:53.584948+00:00",
       "scope": "whole board",
       "matched": 0,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:05.783936+00:00",
+      "last_success": "2026-12-22T08:52:53.584948+00:00",
       "alerted": false
     },
     "Freshworks": {
@@ -10262,10 +10262,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/freshworks/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:06.892162+00:00",
+      "checked_at": "2026-12-22T08:52:54.920325+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10276,25 +10276,25 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/atlassian/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:07.084629+00:00",
+      "checked_at": "2026-12-22T08:52:55.075916+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
     "Twilio India": {
       "company": "Twilio India",
       "status": "ok",
-      "total": 108,
+      "total": 107,
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:05.812660+00:00",
+      "checked_at": "2026-12-22T08:52:53.918764+00:00",
       "scope": "whole board",
       "matched": 5,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:05.812660+00:00",
+      "last_success": "2026-12-22T08:52:53.918764+00:00",
       "alerted": false
     },
     "CRED": {
@@ -10304,10 +10304,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://api.lever.co/v0/postings/dreamplug?mode=json",
-      "checked_at": "2026-12-22T01:24:07.470164+00:00",
+      "checked_at": "2026-12-22T08:52:55.253101+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10318,10 +10318,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/curefit/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:07.672492+00:00",
+      "checked_at": "2026-12-22T08:52:55.465986+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10332,53 +10332,53 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://api.lever.co/v0/postings/zepto?mode=json",
-      "checked_at": "2026-12-22T01:24:07.584373+00:00",
+      "checked_at": "2026-12-22T08:52:55.288875+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
     "Meesho": {
       "company": "Meesho",
       "status": "ok",
-      "total": 63,
+      "total": 62,
       "pages": 1,
       "detail": "",
       "source_url": "https://api.lever.co/v0/postings/meesho?mode=json",
-      "checked_at": "2026-12-22T01:24:07.265285+00:00",
+      "checked_at": "2026-12-22T08:52:55.164649+00:00",
       "scope": "whole board",
       "matched": 2,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:07.265285+00:00",
+      "last_success": "2026-12-22T08:52:55.164649+00:00",
       "alerted": false
     },
     "Samsara India": {
       "company": "Samsara India",
       "status": "ok",
-      "total": 317,
+      "total": 318,
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/samsara/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:06.416550+00:00",
+      "checked_at": "2026-12-22T08:52:53.920985+00:00",
       "scope": "whole board",
       "matched": 0,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:06.416550+00:00",
+      "last_success": "2026-12-22T08:52:53.920985+00:00",
       "alerted": false
     },
     "Notion India": {
       "company": "Notion India",
       "status": "ok",
-      "total": 175,
+      "total": 176,
       "pages": 1,
       "detail": "",
       "source_url": "https://api.ashbyhq.com/posting-api/job-board/notion?includeCompensation=true",
-      "checked_at": "2026-12-22T01:24:07.800301+00:00",
+      "checked_at": "2026-12-22T08:52:55.607865+00:00",
       "scope": "whole board",
       "matched": 0,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:07.800301+00:00",
+      "last_success": "2026-12-22T08:52:55.607865+00:00",
       "alerted": false
     },
     "ShareChat": {
@@ -10388,10 +10388,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/sharechat/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:08.178982+00:00",
+      "checked_at": "2026-12-22T08:52:56.100201+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10402,10 +10402,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/juspay/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:08.504065+00:00",
+      "checked_at": "2026-12-22T08:52:56.449801+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10416,25 +10416,25 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/urbancompany/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:08.389023+00:00",
+      "checked_at": "2026-12-22T08:52:56.256492+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
     "InMobi": {
       "company": "InMobi",
       "status": "ok",
-      "total": 55,
+      "total": 54,
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/inmobi/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:07.965789+00:00",
+      "checked_at": "2026-12-22T08:52:56.010911+00:00",
       "scope": "whole board",
       "matched": 0,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:07.965789+00:00",
+      "last_success": "2026-12-22T08:52:56.010911+00:00",
       "alerted": false
     },
     "Atlan": {
@@ -10444,11 +10444,11 @@
       "pages": 1,
       "detail": "",
       "source_url": "https://api.ashbyhq.com/posting-api/job-board/atlan?includeCompensation=true",
-      "checked_at": "2026-12-22T01:24:08.567100+00:00",
+      "checked_at": "2026-12-22T08:52:56.533665+00:00",
       "scope": "whole board",
       "matched": 1,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:08.567100+00:00",
+      "last_success": "2026-12-22T08:52:56.533665+00:00",
       "alerted": false
     },
     "Instabase": {
@@ -10458,10 +10458,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/instabase/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:08.647995+00:00",
+      "checked_at": "2026-12-22T08:52:56.583044+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10472,11 +10472,11 @@
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/observeai/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:08.784131+00:00",
+      "checked_at": "2026-12-22T08:52:56.716000+00:00",
       "scope": "whole board",
       "matched": 1,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:08.784131+00:00",
+      "last_success": "2026-12-22T08:52:56.716000+00:00",
       "alerted": false
     },
     "Yellow.ai": {
@@ -10486,10 +10486,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://api.lever.co/v0/postings/yellowmessenger?mode=json",
-      "checked_at": "2026-12-22T01:24:08.691945+00:00",
+      "checked_at": "2026-12-22T08:52:56.637545+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10500,10 +10500,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/harness/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:08.977606+00:00",
+      "checked_at": "2026-12-22T08:52:56.737799+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10514,11 +10514,11 @@
       "pages": 1,
       "detail": "",
       "source_url": "https://api.lever.co/v0/postings/hevo?mode=json",
-      "checked_at": "2026-12-22T01:24:08.748166+00:00",
+      "checked_at": "2026-12-22T08:52:56.706699+00:00",
       "scope": "whole board",
       "matched": 0,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:08.748166+00:00",
+      "last_success": "2026-12-22T08:52:56.706699+00:00",
       "alerted": false
     },
     "Plivo": {
@@ -10528,10 +10528,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/plivo/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:09.015485+00:00",
+      "checked_at": "2026-12-22T08:52:56.863188+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10542,11 +10542,11 @@
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/simpplr/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:09.301559+00:00",
+      "checked_at": "2026-12-22T08:52:56.915045+00:00",
       "scope": "whole board",
       "matched": 0,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:09.301559+00:00",
+      "last_success": "2026-12-22T08:52:56.915045+00:00",
       "alerted": false
     },
     "Multiplier": {
@@ -10556,10 +10556,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/multiplier/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:09.236244+00:00",
+      "checked_at": "2026-12-22T08:52:56.879154+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10570,10 +10570,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/pixis/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:09.351020+00:00",
+      "checked_at": "2026-12-22T08:52:57.002457+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10584,10 +10584,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://api.lever.co/v0/postings/lambdatest?mode=json",
-      "checked_at": "2026-12-22T01:24:09.128315+00:00",
+      "checked_at": "2026-12-22T08:52:56.872327+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10598,10 +10598,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/moveworks/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:09.459910+00:00",
+      "checked_at": "2026-12-22T08:52:57.015144+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10612,10 +10612,10 @@
       "pages": 0,
       "detail": "HTTP 429",
       "source_url": "https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs",
-      "checked_at": "2026-12-22T01:24:01.658397+00:00",
+      "checked_at": "2026-12-22T08:52:51.313938+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 95,
+      "consecutive_errors": 96,
       "last_success": "2026-11-16T02:06:18.631069+00:00",
       "alerted": false
     },
@@ -10626,25 +10626,25 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/dataweave/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:09.584996+00:00",
+      "checked_at": "2026-12-22T08:52:57.157373+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
     "Sigmoid": {
       "company": "Sigmoid",
       "status": "ok",
-      "total": 47,
+      "total": 48,
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/sigmoid/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:09.523429+00:00",
+      "checked_at": "2026-12-22T08:52:57.027190+00:00",
       "scope": "whole board",
       "matched": 3,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:09.523429+00:00",
+      "last_success": "2026-12-22T08:52:57.027190+00:00",
       "alerted": false
     },
     "Contentstack": {
@@ -10654,11 +10654,11 @@
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/contentstack/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:09.671438+00:00",
+      "checked_at": "2026-12-22T08:52:57.174637+00:00",
       "scope": "whole board",
       "matched": 2,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:09.671438+00:00",
+      "last_success": "2026-12-22T08:52:57.174637+00:00",
       "alerted": false
     },
     "Builder.ai": {
@@ -10668,10 +10668,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/builderai/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:09.763711+00:00",
+      "checked_at": "2026-12-22T08:52:57.242332+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10682,10 +10682,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/saaslabs/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:09.998973+00:00",
+      "checked_at": "2026-12-22T08:52:57.310656+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10696,10 +10696,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/catchpoint/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:10.011332+00:00",
+      "checked_at": "2026-12-22T08:52:57.429200+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10710,11 +10710,11 @@
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/tenstorrent/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:09.541712+00:00",
+      "checked_at": "2026-12-22T08:52:57.140203+00:00",
       "scope": "whole board",
       "matched": 0,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:09.541712+00:00",
+      "last_success": "2026-12-22T08:52:57.140203+00:00",
       "alerted": false
     },
     "Postman": {
@@ -10724,10 +10724,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:10.299632+00:00",
+      "checked_at": "2026-12-22T08:52:57.490729+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10738,10 +10738,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/chargebee/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:10.452200+00:00",
+      "checked_at": "2026-12-22T08:52:57.648617+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10752,10 +10752,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/darwinbox/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:10.583984+00:00",
+      "checked_at": "2026-12-22T08:52:57.731693+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10766,10 +10766,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/whatfix/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:10.593073+00:00",
+      "checked_at": "2026-12-22T08:52:57.794380+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10780,10 +10780,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/alphonso/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:10.761598+00:00",
+      "checked_at": "2026-12-22T08:52:57.980081+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10794,10 +10794,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/sprinklr/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:10.794419+00:00",
+      "checked_at": "2026-12-22T08:52:57.992490+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10808,10 +10808,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/moengage/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:10.946579+00:00",
+      "checked_at": "2026-12-22T08:52:58.175812+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10822,10 +10822,10 @@
       "pages": 0,
       "detail": "HTTP 404",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/clevertap/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:10.996496+00:00",
+      "checked_at": "2026-12-22T08:52:58.214623+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10836,10 +10836,10 @@
       "pages": 0,
       "detail": "HTTP 429",
       "source_url": "https://cognizant.wd1.myworkdayjobs.com/wday/cxs/cognizant/Cognizant_Careers/jobs",
-      "checked_at": "2026-12-22T01:24:11.160701+00:00",
+      "checked_at": "2026-12-22T08:52:58.225906+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -10850,11 +10850,11 @@
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/drweng/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:11.162209+00:00",
+      "checked_at": "2026-12-22T08:52:58.311862+00:00",
       "scope": "whole board",
       "matched": 0,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:11.162209+00:00",
+      "last_success": "2026-12-22T08:52:58.311862+00:00",
       "alerted": false
     },
     "Warner Bros Discovery": {
@@ -10864,10 +10864,10 @@
       "pages": 0,
       "detail": "HTTP 429",
       "source_url": "https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs",
-      "checked_at": "2026-12-22T01:24:07.910084+00:00",
+      "checked_at": "2026-12-22T08:52:55.635317+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 3,
+      "consecutive_errors": 4,
       "last_success": "2026-12-21T02:02:01.458916+00:00",
       "alerted": false
     },
@@ -10878,25 +10878,25 @@
       "pages": 0,
       "detail": "HTTP 429",
       "source_url": "https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs",
-      "checked_at": "2026-12-22T01:24:10.311153+00:00",
+      "checked_at": "2026-12-22T08:52:57.641863+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 22,
+      "consecutive_errors": 23,
       "last_success": "2026-12-17T02:24:14.316874+00:00",
       "alerted": false
     },
     "Anthropic": {
       "company": "Anthropic",
       "status": "ok",
-      "total": 730,
+      "total": 732,
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:11.164790+00:00",
+      "checked_at": "2026-12-22T08:52:58.313431+00:00",
       "scope": "whole board",
       "matched": 0,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:11.164790+00:00",
+      "last_success": "2026-12-22T08:52:58.313431+00:00",
       "alerted": false
     },
     "Perplexity": {
@@ -10906,11 +10906,11 @@
       "pages": 1,
       "detail": "",
       "source_url": "https://api.ashbyhq.com/posting-api/job-board/perplexity?includeCompensation=true",
-      "checked_at": "2026-12-22T01:24:12.052892+00:00",
+      "checked_at": "2026-12-22T08:52:58.430931+00:00",
       "scope": "whole board",
       "matched": 0,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:12.052892+00:00",
+      "last_success": "2026-12-22T08:52:58.430931+00:00",
       "alerted": false
     },
     "Ramp": {
@@ -10920,11 +10920,11 @@
       "pages": 1,
       "detail": "",
       "source_url": "https://api.ashbyhq.com/posting-api/job-board/ramp?includeCompensation=true",
-      "checked_at": "2026-12-22T01:24:11.502099+00:00",
+      "checked_at": "2026-12-22T08:52:58.405746+00:00",
       "scope": "whole board",
       "matched": 0,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:11.502099+00:00",
+      "last_success": "2026-12-22T08:52:58.405746+00:00",
       "alerted": false
     },
     "Linear": {
@@ -10934,11 +10934,11 @@
       "pages": 1,
       "detail": "",
       "source_url": "https://api.ashbyhq.com/posting-api/job-board/linear?includeCompensation=true",
-      "checked_at": "2026-12-22T01:24:12.355338+00:00",
+      "checked_at": "2026-12-22T08:52:58.692351+00:00",
       "scope": "whole board",
       "matched": 0,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:12.355338+00:00",
+      "last_success": "2026-12-22T08:52:58.692351+00:00",
       "alerted": false
     },
     "Vercel": {
@@ -10948,11 +10948,11 @@
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/vercel/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:12.459938+00:00",
+      "checked_at": "2026-12-22T08:52:58.794400+00:00",
       "scope": "whole board",
       "matched": 0,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:12.459938+00:00",
+      "last_success": "2026-12-22T08:52:58.794400+00:00",
       "alerted": false
     },
     "Graviton Research Capital": {
@@ -10962,11 +10962,11 @@
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/gravitonresearchcapital/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:12.661726+00:00",
+      "checked_at": "2026-12-22T08:52:58.942306+00:00",
       "scope": "whole board",
       "matched": 5,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:12.661726+00:00",
+      "last_success": "2026-12-22T08:52:58.942306+00:00",
       "alerted": false
     },
     "Glean": {
@@ -10976,39 +10976,39 @@
       "pages": 1,
       "detail": "",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/gleanwork/jobs?content=true",
-      "checked_at": "2026-12-22T01:24:12.526994+00:00",
+      "checked_at": "2026-12-22T08:52:58.829457+00:00",
       "scope": "whole board",
       "matched": 5,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:12.526994+00:00",
+      "last_success": "2026-12-22T08:52:58.829457+00:00",
       "alerted": false
     },
     "OpenAI": {
       "company": "OpenAI",
       "status": "ok",
-      "total": 895,
+      "total": 893,
       "pages": 1,
       "detail": "",
       "source_url": "https://api.ashbyhq.com/posting-api/job-board/openai?includeCompensation=true",
-      "checked_at": "2026-12-22T01:24:11.222575+00:00",
+      "checked_at": "2026-12-22T08:52:58.359463+00:00",
       "scope": "whole board",
       "matched": 1,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:11.222575+00:00",
+      "last_success": "2026-12-22T08:52:58.359463+00:00",
       "alerted": false
     },
     "Salesforce India": {
       "company": "Salesforce India",
       "status": "ok",
-      "total": 76,
+      "total": 70,
       "pages": 4,
       "detail": "",
       "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs",
-      "checked_at": "2026-12-22T01:24:10.708208+00:00",
+      "checked_at": "2026-12-22T08:52:57.952457+00:00",
       "scope": "India country facet",
       "matched": 1,
       "consecutive_errors": 0,
-      "last_success": "2026-12-22T01:24:10.708208+00:00",
+      "last_success": "2026-12-22T08:52:57.952457+00:00",
       "alerted": false
     },
     "Micron Technology": {
@@ -11018,10 +11018,10 @@
       "pages": 0,
       "detail": "HTTP 429",
       "source_url": "https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs",
-      "checked_at": "2026-12-22T01:24:00.672741+00:00",
+      "checked_at": "2026-12-22T08:52:50.479111+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 361,
+      "consecutive_errors": 362,
       "last_success": null,
       "alerted": false
     },
@@ -13216,10 +13216,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://voleon.com/careers/",
-      "checked_at": "2026-12-20T18:21:35.004623+00:00",
+      "checked_at": "2026-12-22T08:53:02.359264+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13230,10 +13230,10 @@
       "pages": 1,
       "detail": "Generic extraction; site-specific pagination/coverage not verified",
       "source_url": "https://www.xtxmarkets.com/careers/",
-      "checked_at": "2026-12-20T18:21:35.603059+00:00",
+      "checked_at": "2026-12-22T08:53:02.360925+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13244,10 +13244,10 @@
       "pages": 0,
       "detail": "TimeoutError: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://careers.sig.com/\", waiting until \"domcontentloaded\"\n",
       "source_url": "https://careers.sig.com/",
-      "checked_at": "2026-12-20T18:21:37.499920+00:00",
+      "checked_at": "2026-12-22T08:53:02.361282+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13258,10 +13258,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://careers.imc.com/global/en",
-      "checked_at": "2026-12-20T18:21:38.601767+00:00",
+      "checked_at": "2026-12-22T08:53:03.807916+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13272,10 +13272,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://www.virtu.com/careers/",
-      "checked_at": "2026-12-20T18:22:03.027078+00:00",
+      "checked_at": "2026-12-22T08:53:04.283839+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13286,10 +13286,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://www.mavensecurities.com/careers",
-      "checked_at": "2026-12-20T18:22:03.027418+00:00",
+      "checked_at": "2026-12-22T08:53:05.937232+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13300,10 +13300,10 @@
       "pages": 0,
       "detail": "TimeoutError: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.millennium.com/careers\", waiting until \"domcontentloaded\"\n",
       "source_url": "https://www.millennium.com/careers",
-      "checked_at": "2026-12-20T18:22:03.027599+00:00",
+      "checked_at": "2026-12-22T08:53:27.847802+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13314,10 +13314,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://www.aqr.com/Careers",
-      "checked_at": "2026-12-20T18:22:04.717341+00:00",
+      "checked_at": "2026-12-22T08:53:27.848839+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13328,10 +13328,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://www.gresearch.com/careers/",
-      "checked_at": "2026-12-20T18:22:06.313903+00:00",
+      "checked_at": "2026-12-22T08:53:27.849550+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13342,10 +13342,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://www.worldquant.com/careers/",
-      "checked_at": "2026-12-20T18:22:07.167059+00:00",
+      "checked_at": "2026-12-22T08:53:30.556908+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13356,24 +13356,24 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://www.squarepoint-capital.com/careers",
-      "checked_at": "2026-12-20T18:22:28.523934+00:00",
+      "checked_at": "2026-12-22T08:53:30.978930+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
     "Akuna Capital": {
       "company": "Akuna Capital",
       "status": "partial",
-      "total": 15,
+      "total": 16,
       "pages": 1,
       "detail": "Generic extraction; site-specific pagination/coverage not verified",
       "source_url": "https://akunacapital.com/careers/",
-      "checked_at": "2026-12-20T18:22:28.524208+00:00",
+      "checked_at": "2026-12-22T08:53:32.163056+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13384,10 +13384,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://www.flowtraders.com/careers",
-      "checked_at": "2026-12-20T18:22:28.524433+00:00",
+      "checked_at": "2026-12-22T08:53:53.331464+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13398,10 +13398,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://explore.jobs.netflix.net/careers",
-      "checked_at": "2026-12-20T18:22:30.466439+00:00",
+      "checked_at": "2026-12-22T08:53:53.331815+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13412,10 +13412,10 @@
       "pages": 0,
       "detail": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.roblox.com/jobs\nCall log:\n  - navigating to \"https://careers.roblox.com/jobs\", waiting until \"domcontentloaded\"\n",
       "source_url": "https://careers.roblox.com/jobs",
-      "checked_at": "2026-12-20T18:22:30.562714+00:00",
+      "checked_at": "2026-12-22T08:53:53.331997+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13426,10 +13426,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://careers.duolingo.com/",
-      "checked_at": "2026-12-20T18:22:30.771878+00:00",
+      "checked_at": "2026-12-22T08:53:53.551073+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13440,10 +13440,10 @@
       "pages": 1,
       "detail": "Generic extraction; site-specific pagination/coverage not verified",
       "source_url": "https://block.xyz/careers",
-      "checked_at": "2026-12-20T18:22:35.072948+00:00",
+      "checked_at": "2026-12-22T08:53:55.445958+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13454,10 +13454,10 @@
       "pages": 0,
       "detail": "Access challenge; no bypass attempted",
       "source_url": "https://www.tesla.com/careers/search/?query={role}&region=India",
-      "checked_at": "2026-12-20T18:22:35.073308+00:00",
+      "checked_at": "2026-12-22T08:53:56.339911+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13468,10 +13468,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://careers.doordash.com/",
-      "checked_at": "2026-12-20T18:22:35.073523+00:00",
+      "checked_at": "2026-12-22T08:54:02.802621+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13482,10 +13482,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://asana.com/jobs",
-      "checked_at": "2026-12-20T18:22:36.530650+00:00",
+      "checked_at": "2026-12-22T08:54:02.802985+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13496,24 +13496,24 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://careers.datadoghq.com/",
-      "checked_at": "2026-12-20T18:22:36.792238+00:00",
+      "checked_at": "2026-12-22T08:54:02.803200+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
     "Snap": {
       "company": "Snap",
       "status": "partial",
-      "total": 54,
+      "total": 55,
       "pages": 1,
-      "detail": "Generic extraction; site-specific pagination/coverage not verified; detail limit 30/54",
+      "detail": "Generic extraction; site-specific pagination/coverage not verified; detail limit 30/55",
       "source_url": "https://careers.snap.com/jobs",
-      "checked_at": "2026-12-20T18:22:38.605832+00:00",
+      "checked_at": "2026-12-22T08:54:04.533775+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13524,10 +13524,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://www.lifeatspotify.com/jobs",
-      "checked_at": "2026-12-20T18:22:52.001855+00:00",
+      "checked_at": "2026-12-22T08:54:04.597949+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13538,10 +13538,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://dropbox.com/jobs",
-      "checked_at": "2026-12-20T18:22:52.002215+00:00",
+      "checked_at": "2026-12-22T08:54:05.026048+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13552,10 +13552,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://www.pinterestcareers.com/",
-      "checked_at": "2026-12-20T18:22:52.002432+00:00",
+      "checked_at": "2026-12-22T08:54:15.751807+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13566,10 +13566,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://plaid.com/careers/",
-      "checked_at": "2026-12-20T18:22:53.570972+00:00",
+      "checked_at": "2026-12-22T08:54:15.752196+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13580,10 +13580,10 @@
       "pages": 1,
       "detail": "Generic extraction; site-specific pagination/coverage not verified",
       "source_url": "https://www.figma.com/careers/",
-      "checked_at": "2026-12-20T18:22:53.603318+00:00",
+      "checked_at": "2026-12-22T08:54:15.752403+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13594,10 +13594,10 @@
       "pages": 1,
       "detail": "Generic extraction; site-specific pagination/coverage not verified",
       "source_url": "https://discord.com/careers",
-      "checked_at": "2026-12-20T18:22:54.373823+00:00",
+      "checked_at": "2026-12-22T08:54:17.376134+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13608,10 +13608,10 @@
       "pages": 1,
       "detail": "Generic extraction; site-specific pagination/coverage not verified; detail limit 30/66",
       "source_url": "https://careers.robinhood.com/",
-      "checked_at": "2026-12-20T18:23:02.807736+00:00",
+      "checked_at": "2026-12-22T08:54:19.230088+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13622,10 +13622,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://c3.ai/careers/",
-      "checked_at": "2026-12-20T18:23:02.808108+00:00",
+      "checked_at": "2026-12-22T08:54:24.788885+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13636,10 +13636,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://www.blackstone.com/careers/",
-      "checked_at": "2026-12-20T18:23:02.808360+00:00",
+      "checked_at": "2026-12-22T08:54:30.943396+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13650,10 +13650,10 @@
       "pages": 0,
       "detail": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://ebaycareers.com/\nCall log:\n  - navigating to \"https://ebaycareers.com/\", waiting until \"domcontentloaded\"\n",
       "source_url": "https://ebaycareers.com/",
-      "checked_at": "2026-12-20T18:23:04.299162+00:00",
+      "checked_at": "2026-12-22T08:54:30.943811+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13664,10 +13664,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://x.ai/careers",
-      "checked_at": "2026-12-20T18:23:04.480171+00:00",
+      "checked_at": "2026-12-22T08:54:30.944055+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13678,10 +13678,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://github.careers/",
-      "checked_at": "2026-12-20T18:23:04.928946+00:00",
+      "checked_at": "2026-12-22T08:54:31.100365+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13692,10 +13692,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://www.palantir.com/careers/",
-      "checked_at": "2026-12-20T22:23:15.591201+00:00",
+      "checked_at": "2026-12-22T08:54:32.501988+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -13706,10 +13706,10 @@
       "pages": 1,
       "detail": "No structured postings extracted; not proof of zero openings",
       "source_url": "https://www.lyft.com/careers",
-      "checked_at": "2026-12-20T22:23:15.592263+00:00",
+      "checked_at": "2026-12-22T08:54:32.504308+00:00",
       "scope": "whole board",
       "matched": 0,
-      "consecutive_errors": 60,
+      "consecutive_errors": 61,
       "last_success": null,
       "alerted": false
     },
@@ -14022,5 +14022,5 @@
       "alerted": false
     }
   },
-  "browser_cursor": 156
+  "browser_cursor": 192
 }
